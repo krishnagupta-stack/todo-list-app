@@ -1,0 +1,117 @@
+  body{
+/* background-color: rgb(223, 213, 200); */
+background: #a89a9a;  
+height: 100vh;
+display: flex;
+justify-content: center;
+align-items:center;
+  }
+
+.todo{ 
+    width: 400px;
+    height: 500px;
+    max-height: 500px; 
+    overflow-y: auto;
+     text-align: center; 
+     padding: 20px;
+     background:#a89a9a;  
+     border-radius: 10px;
+     box-shadow: 0 4px 10px rgba(0,0,0,0,2);
+     position:fixed ;
+    /* margin-top: 200px; */
+ }
+.todo input,button{
+    font-size: 20px;
+    /* background-color: #bd6161; */
+    background: #a89a9a;
+     border: 1px solid #f4eeee;
+     border-radius: 3px;
+     color: rgb(17, 19, 19);
+     
+} 
+ #List{
+    max-height: 300px;
+    overflow-y: auto;
+    list-style-position: inside;
+    text-align: center;
+    padding:0px;
+    /* margin-right: 200px; */
+    font-size: 20px;
+    position: fixed;   
+ }
+
+.deletebtn:hover{
+        color: red;  
+}
+
+#count{
+    font-size: 20px;
+    display: flex;
+}
+p{
+    display: flex;
+    font-size: 18px;  
+}
+#completed{
+    font-size: 20px;
+    
+}
+
+#List li{
+    display:flex;
+    align-items:center; 
+    gap:10px;
+    padding:12px;
+    margin:10px 0;
+    border-radius:10px;
+    list-style:none;
+    width: 370px;
+
+}
+
+#List li span{
+    flex:1;
+    text-align: left;
+    
+}
+
+.completebtn{
+    color:rgb(75, 8, 209);
+    border:none;
+    padding:8px 12px;
+    border-radius:6px;
+    cursor:pointer;
+    font-size: 13px;
+    background: #a89a9a; 
+    font-weight: bold; 
+}
+
+.completebtn:hover{
+ color: green;
+}
+
+.deletebtn{
+    color:red;
+    border:none;
+    padding:8px 12px;
+    border-radius:6px;
+    cursor:pointer;
+    font-size: 13px;
+    background: #a89a9a;  
+    font-weight: bold;
+}
+
+.deletebtn:hover{
+    color:#b52a37;
+}
+
+.completed{
+    text-decoration:line-through;
+    color:rgb(145, 90, 90);
+    font-weight: bold;
+}
+.task-count{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
